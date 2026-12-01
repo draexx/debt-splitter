@@ -2,10 +2,13 @@
 
 Motor client-side para dividir gastos y simplificar deudas entre varias personas. La aplicación calcula balances exactos en centavos, reduce el grafo de pagos y mantiene el estado en el navegador sin backend.
 
+Proyecto de **The Lab — Pedro Carranza**, con el monograma oficial y un sistema visual coherente con la marca: azul técnico, acento naranja, tipografía Inter/Orbitron y lenguaje de terminal.
+
 ## Características
 
 - React 19, TypeScript estricto y Vite.
 - Interfaz responsive construida con Tailwind CSS y Lucide.
+- Fuentes Inter y Orbitron autoalojadas, sin llamadas a servicios tipográficos externos.
 - División equitativa con manejo correcto de centavos indivisibles.
 - Simplificación determinista de pagos entre acreedores y deudores.
 - Persistencia local automática.
@@ -40,7 +43,7 @@ El build es completamente estático:
 pnpm build
 ```
 
-En Cloudflare Pages, conecta el repositorio de GitHub y usa:
+La producción actual se publica con Wrangler sobre Cloudflare Pages. Para conectar despliegues automáticos desde GitHub, usa:
 
 - **Package manager:** pnpm (detectado por `pnpm-lock.yaml`)
 - **Build command:** `pnpm build`
@@ -65,6 +68,7 @@ Los despliegues conservados incluyen los 100 más recientes y el despliegue de p
 src/
 ├── components/       # Gestión de participantes, gastos y liquidaciones
 ├── hooks/            # Persistencia local reutilizable
+├── lib/              # Formatos y utilidades de presentación
 ├── services/         # Motor de deuda y codec de estado URL
 ├── types/            # Contratos del libro
 └── App.tsx           # Composición de la experiencia

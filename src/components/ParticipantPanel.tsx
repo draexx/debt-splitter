@@ -11,11 +11,11 @@ interface ParticipantPanelProps {
 }
 
 const AVATAR_COLORS = [
-  'bg-[#d7f442] text-[#1a211c]',
-  'bg-[#ffc9b8] text-[#1a211c]',
-  'bg-[#c9c8ff] text-[#1a211c]',
-  'bg-[#bdeee5] text-[#1a211c]',
-  'bg-[#f4dc8d] text-[#1a211c]',
+  'bg-[#35a9db] text-white',
+  'bg-[#e9691e] text-white',
+  'bg-[#0e3146] text-white',
+  'bg-[#b8dff0] text-[#0e3146]',
+  'bg-[#ffd0b4] text-[#0e3146]',
 ];
 
 export function ParticipantPanel({
@@ -92,7 +92,7 @@ export function ParticipantPanel({
         />
         <button
           type="submit"
-          className="grid size-11 shrink-0 place-items-center rounded-2xl bg-[#1a211c] text-white transition hover:bg-[#303b33] disabled:cursor-not-allowed disabled:opacity-40"
+          className="grid size-11 shrink-0 place-items-center rounded-md bg-[#e9691e] text-white transition hover:bg-[#d75c13] disabled:cursor-not-allowed disabled:opacity-40"
           disabled={!name.trim()}
           aria-label="Añadir participante"
         >

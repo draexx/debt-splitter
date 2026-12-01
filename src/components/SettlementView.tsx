@@ -25,7 +25,7 @@ export function SettlementView({
       <div className="border-b border-white/10 p-5 sm:p-6">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <span className="icon-tile bg-[#d7f442] text-[#1a211c]">
+            <span className="icon-tile bg-[#e9691e] text-white">
               <Scale size={18} />
             </span>
             <div>
@@ -48,7 +48,7 @@ export function SettlementView({
         {settlements.length === 0 ? (
           <div className="rounded-2xl border border-white/10 bg-white/5 p-6 text-center">
             <CheckCircle2
-              className="mx-auto text-[#d7f442]"
+              className="mx-auto text-[#35a9db]"
               size={34}
               strokeWidth={1.7}
             />
@@ -68,7 +68,7 @@ export function SettlementView({
                   0{index + 1}
                 </span>
                 <div className="flex items-center gap-2.5">
-                  <span className="grid size-9 place-items-center rounded-full bg-[#ffc9b8] text-[11px] font-extrabold text-[#1a211c]">
+                  <span className="grid size-9 place-items-center rounded-full bg-[#e9691e] text-[11px] font-extrabold text-white">
                     {getInitials(settlement.fromName)}
                   </span>
                   <div className="min-w-0">
@@ -82,11 +82,11 @@ export function SettlementView({
                 </div>
                 <div className="my-3 flex items-center gap-2">
                   <span className="h-px flex-1 bg-white/10" />
-                  <ArrowDownLeft size={13} className="text-[#d7f442]" />
-                  <span className="text-lg font-black tabular-nums text-[#d7f442]">
+                  <ArrowDownLeft size={13} className="text-[#35a9db]" />
+                  <span className="text-lg font-black tabular-nums text-[#35a9db]">
                     {formatCurrency(settlement.amount, currency)}
                   </span>
-                  <ArrowRight size={13} className="text-[#d7f442]" />
+                  <ArrowRight size={13} className="text-[#35a9db]" />
                   <span className="h-px flex-1 bg-white/10" />
                 </div>
                 <div className="flex items-center justify-end gap-2.5">
@@ -96,7 +96,7 @@ export function SettlementView({
                     </p>
                     <p className="text-xs font-bold">{settlement.toName}</p>
                   </div>
-                  <span className="grid size-9 place-items-center rounded-full bg-[#c9c8ff] text-[11px] font-extrabold text-[#1a211c]">
+                  <span className="grid size-9 place-items-center rounded-full bg-[#b8dff0] text-[11px] font-extrabold text-[#0e3146]">
                     {getInitials(settlement.toName)}
                   </span>
                 </div>
@@ -120,9 +120,9 @@ export function SettlementView({
                   <span
                     className={`font-bold tabular-nums ${
                       balance.netBalance > 0
-                        ? 'text-[#d7f442]'
+                        ? 'text-[#35a9db]'
                         : balance.netBalance < 0
-                          ? 'text-[#ffc9b8]'
+                          ? 'text-[#ff9a5d]'
                           : 'text-white/35'
                     }`}
                   >

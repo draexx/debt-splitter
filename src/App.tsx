@@ -180,23 +180,24 @@ function App() {
 
   return (
     <div className="app-shell min-h-screen">
-      <header className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-5 sm:px-7 lg:px-10">
-        <a href="/" className="flex items-center gap-3" aria-label="DGS inicio">
+      <header className="site-header">
+        <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-5 sm:px-7 lg:px-10">
+        <a href="/" className="flex items-center gap-3 text-white" aria-label="DGS inicio">
           <span className="logo-mark" aria-hidden="true">
-            <span />
-            <span />
-            <span />
+            <img src="/pc-monogram-white.svg" alt="" />
           </span>
           <div>
-            <p className="text-sm font-black tracking-[-0.02em]">DGS</p>
-            <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#777d78]">
-              Debt Graph Splitter
+            <p className="brand-display text-sm font-black tracking-[0.08em]">
+              DGS
+            </p>
+            <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-white/45">
+              Pedro Carranza · The Lab
             </p>
           </div>
         </a>
 
         <div className="flex items-center gap-2">
-          <span className="hidden items-center gap-1.5 rounded-full border border-black/8 bg-white/50 px-3 py-2 text-[11px] font-bold text-[#657068] sm:inline-flex">
+          <span className="hidden items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-2 text-[11px] font-bold text-white/55 sm:inline-flex">
             <ShieldCheck size={13} />
             Local y privado
           </span>
@@ -214,14 +215,15 @@ function App() {
             Compartir
           </button>
         </div>
+        </div>
       </header>
 
       <main className="mx-auto w-full max-w-7xl px-4 pb-16 sm:px-7 lg:px-10">
-        <section className="hero-grid relative overflow-hidden rounded-[2rem] border border-black/10 bg-[#e9e6da] p-6 sm:p-9 lg:p-11">
+        <section className="hero-grid relative mt-5 overflow-hidden rounded-xl border border-white/5 bg-[#0e3146] p-6 text-white shadow-[0_24px_60px_rgba(8,27,42,0.16)] sm:p-9 lg:p-11">
           <div className="relative z-10 max-w-2xl">
-            <span className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#1a211c] px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.16em] text-white">
-              <span className="size-1.5 rounded-full bg-[#d7f442]" />
-              División clara · cero cuentas
+            <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.16em] text-white/75">
+              <span className="size-1.5 rounded-full bg-[#e9691e]" />
+              Client-Side Engine · v1.0
             </span>
             <label htmlFor="ledger-title" className="sr-only">
               Nombre del grupo
@@ -235,33 +237,34 @@ function App() {
                   title: event.target.value,
                 }))
               }
-              className="block w-full border-0 bg-transparent p-0 text-4xl font-black tracking-[-0.055em] text-[#1a211c] outline-none placeholder:text-black/25 sm:text-5xl lg:text-6xl"
+              className="brand-display block w-full border-0 bg-transparent p-0 text-4xl font-black tracking-[-0.055em] text-white outline-none placeholder:text-white/25 sm:text-5xl lg:text-6xl"
               placeholder="Nombra tu grupo"
               maxLength={60}
             />
-            <p className="mt-4 max-w-xl text-sm leading-6 text-[#626963] sm:text-base">
+            <p className="mt-4 max-w-xl text-sm leading-6 text-white/60 sm:text-base">
               Registra gastos, divide por quien participó y convierte un grafo
-              de deudas complejo en los pagos más simples posibles.
+              de deudas complejo en los pagos más simples posibles. Sin cuentas
+              ni servidor.
             </p>
           </div>
 
           <div className="relative z-10 mt-8 grid grid-cols-3 gap-2 sm:gap-3 lg:ml-auto lg:mt-0 lg:w-full lg:max-w-sm">
             <div className="metric-card">
-              <CircleDollarSign size={17} className="text-[#77851b]" />
+              <CircleDollarSign size={17} className="text-[#e9691e]" />
               <p className="metric-label">Total gastado</p>
-              <p className="mt-1 truncate text-base font-black tabular-nums sm:text-lg">
+              <p className="mt-1 text-xs font-black tabular-nums sm:text-lg">
                 {formatCurrency(totalSpent, ledger.currency)}
               </p>
             </div>
             <div className="metric-card">
-              <UsersRound size={17} className="text-[#7a6cae]" />
+              <UsersRound size={17} className="text-[#35a9db]" />
               <p className="metric-label">Participantes</p>
               <p className="mt-1 text-2xl font-black tabular-nums">
                 {ledger.participants.length}
               </p>
             </div>
             <div className="metric-card">
-              <WalletCards size={17} className="text-[#bb6651]" />
+              <WalletCards size={17} className="text-[#35a9db]" />
               <p className="metric-label">Pagos</p>
               <p className="mt-1 text-2xl font-black tabular-nums">
                 {settlements.length}
@@ -272,9 +275,9 @@ function App() {
         </section>
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-black/8 bg-white/45 px-4 py-3">
-          <p className="flex items-center gap-2 text-xs font-semibold text-[#727973]">
-            <Check size={14} className="text-[#6f7c17]" />
-            Cambios guardados automáticamente en este navegador
+          <p className="flex items-center gap-2 text-xs font-semibold text-[#526b79]">
+            <Check size={14} className="text-[#168fc4]" />
+            System_Status: Guardado localmente
           </p>
           <label className="flex items-center gap-2 text-[11px] font-bold text-[#727973]">
             Moneda
@@ -286,7 +289,7 @@ function App() {
                   currency: event.target.value as CurrencyCode,
                 }))
               }
-              className="rounded-xl border border-black/10 bg-white px-2.5 py-1.5 text-xs font-bold text-[#1a211c] outline-none focus:border-[#82921f]"
+              className="rounded-md border border-[#0e3146]/15 bg-white px-2.5 py-1.5 text-xs font-bold text-[#0e3146] outline-none focus:border-[#168fc4]"
               aria-label="Moneda"
             >
               {(Object.keys(CURRENCY_LABELS) as CurrencyCode[]).map(
@@ -334,13 +337,13 @@ function App() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3">
           <p>
             Hecho para dividir gastos, no amistades.{' '}
-            <span className="font-bold text-[#1a211c]">100% client-side.</span>
+            <span className="font-bold text-[#0e3146]">100% client-side.</span>
           </p>
           <a
             href="https://github.com/draexx/debt-splitter"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 font-bold transition hover:text-[#1a211c]"
+            className="inline-flex items-center gap-1.5 font-bold transition hover:text-[#e9691e]"
           >
             <Code2 size={14} />
             Código abierto
@@ -351,10 +354,10 @@ function App() {
 
       {notice && (
         <div
-          className="fixed bottom-5 left-1/2 z-50 flex -translate-x-1/2 items-center gap-2 rounded-full bg-[#1a211c] px-4 py-3 text-xs font-bold text-white shadow-xl"
+          className="fixed bottom-5 left-1/2 z-50 flex -translate-x-1/2 items-center gap-2 rounded-md bg-[#0e3146] px-4 py-3 text-xs font-bold text-white shadow-xl"
           role="status"
         >
-          <Check size={14} className="text-[#d7f442]" />
+          <Check size={14} className="text-[#e9691e]" />
           {notice}
         </div>
       )}

@@ -76,7 +76,7 @@ export function ExpenseForm({
   return (
     <section className="panel p-5 sm:p-6" aria-labelledby="expense-title">
       <div className="mb-6 flex items-center gap-3">
-        <span className="icon-tile bg-[#ffc9b8]">
+        <span className="icon-tile bg-[#168fc4]">
           <ReceiptText size={18} strokeWidth={2.2} />
         </span>
         <div>
@@ -167,7 +167,7 @@ export function ExpenseForm({
                   onClick={() => toggleParticipant(participant.id)}
                   className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-bold transition ${
                     selected
-                      ? 'border-[#1a211c] bg-[#1a211c] text-white'
+                      ? 'border-[#0e3146] bg-[#0e3146] text-white'
                       : 'border-black/10 bg-white/60 text-[#59605b] hover:border-black/30'
                   }`}
                   aria-pressed={selected}

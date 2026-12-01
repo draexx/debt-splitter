@@ -1,10 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  font-family:
-    Inter, "Avenir Next", Avenir, "Segoe UI", Helvetica, Arial, sans-serif;
-  color: #1a211c;
-  background: #f5f3ea;
+  font-family: Inter, sans-serif;
+  color: #0e3146;
+  background: #f8fafc;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -35,36 +34,50 @@ button:disabled {
 }
 
 ::selection {
-  color: #1a211c;
-  background: #d7f442;
+  color: #fff;
+  background: #e9691e;
 }
 
 .app-shell {
+  background-color: #f8fafc;
   background-image:
-    radial-gradient(circle at 15% 10%, rgb(215 244 66 / 8%), transparent 25rem),
-    radial-gradient(circle at 90% 35%, rgb(201 200 255 / 15%), transparent 24rem);
+    radial-gradient(circle at 10% 10%, rgb(22 143 196 / 7%), transparent 25rem),
+    radial-gradient(circle at 90% 35%, rgb(233 105 30 / 5%), transparent 24rem);
+}
+
+.site-header {
+  width: 100%;
+  border-bottom: 1px solid rgb(255 255 255 / 8%);
+  background: #0e3146;
+}
+
+.brand-display,
+h1,
+h2,
+h3 {
+  font-family: Orbitron, sans-serif;
 }
 
 .panel {
   border: 1px solid rgb(26 33 28 / 9%);
-  border-radius: 1.5rem;
-  background: rgb(250 249 244 / 86%);
-  box-shadow: 0 1px 1px rgb(26 33 28 / 3%);
+  border-radius: 0.75rem;
+  background: rgb(255 255 255 / 92%);
+  box-shadow: 0 10px 30px rgb(14 49 70 / 5%);
   backdrop-filter: blur(10px);
 }
 
 .panel.panel-dark {
   border-color: rgb(255 255 255 / 8%);
-  background: #1a211c;
+  background: #081b2a;
 }
 
 .input {
   min-height: 2.75rem;
   border: 1px solid rgb(26 33 28 / 10%);
-  border-radius: 0.85rem;
+  border-radius: 0.5rem;
   background: rgb(255 255 255 / 75%);
   padding: 0.7rem 0.8rem;
-  color: #1a211c;
+  color: #0e3146;
   font-size: 0.8125rem;
   font-weight: 600;
   outline: none;
@@ -74,8 +87,8 @@ button:disabled {
 }
 
 .input:focus {
-  border-color: rgb(112 128 25 / 65%);
-  box-shadow: 0 0 0 3px rgb(215 244 66 / 23%);
+  border-color: rgb(22 143 196 / 75%);
+  box-shadow: 0 0 0 3px rgb(22 143 196 / 16%);
 }
 
 .input::placeholder {
@@ -113,8 +126,8 @@ button:disabled {
   flex-shrink: 0;
   place-items: center;
   border-radius: 0.85rem;
-  background: #d7f442;
-  color: #1a211c;
+  background: #e9691e;
+  color: #fff;
 }
 
 .count-badge {
@@ -137,7 +150,7 @@ button:disabled {
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  border-radius: 0.85rem;
+  border-radius: 0.5rem;
   padding-inline: 1rem;
   font-size: 0.75rem;
   font-weight: 800;
@@ -148,24 +161,24 @@ button:disabled {
 }
 
 .primary-button {
-  border: 1px solid #1a211c;
-  background: #1a211c;
+  border: 1px solid #e9691e;
+  background: #e9691e;
   color: #fff;
 }
 
 .primary-button:hover:not(:disabled) {
   transform: translateY(-1px);
-  background: #303a33;
+  background: #d75c13;
 }
 
 .secondary-button {
-  border: 1px solid rgb(26 33 28 / 10%);
-  background: rgb(255 255 255 / 45%);
-  color: #424a44;
+  border: 1px solid rgb(255 255 255 / 18%);
+  background: rgb(255 255 255 / 6%);
+  color: #fff;
 }
 
 .secondary-button:hover {
-  background: rgb(255 255 255 / 80%);
+  background: rgb(255 255 255 / 12%);
 }
 
 .primary-button:disabled {
@@ -173,60 +186,25 @@ button:disabled {
 }
 
 .logo-mark {
-  position: relative;
+  display: grid;
+  width: 3rem;
+  height: 2.1rem;
+  place-items: center;
+}
+
+.logo-mark img {
   display: block;
-  width: 2.35rem;
-  height: 2.35rem;
-  border-radius: 0.8rem;
-  background: #1a211c;
-}
-
-.logo-mark span {
-  position: absolute;
-  width: 0.43rem;
-  height: 0.43rem;
-  border-radius: 999px;
-  background: #d7f442;
-}
-
-.logo-mark span:nth-child(1) {
-  top: 0.55rem;
-  left: 0.55rem;
-}
-
-.logo-mark span:nth-child(2) {
-  top: 0.9rem;
-  right: 0.5rem;
-}
-
-.logo-mark span:nth-child(3) {
-  bottom: 0.48rem;
-  left: 0.78rem;
-}
-
-.logo-mark::before,
-.logo-mark::after {
-  position: absolute;
-  left: 0.78rem;
-  top: 1.05rem;
-  width: 0.95rem;
-  height: 1px;
-  background: #d7f442;
-  content: "";
-  transform: rotate(24deg);
-  transform-origin: left;
-}
-
-.logo-mark::after {
-  top: 1.72rem;
-  width: 0.83rem;
-  transform: rotate(-45deg);
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .hero-grid {
   display: grid;
   gap: 1.5rem;
-  background-image: linear-gradient(125deg, transparent 55%, rgb(255 255 255 / 30%));
+  background-image:
+    linear-gradient(125deg, transparent 55%, rgb(53 169 219 / 10%)),
+    radial-gradient(circle at 75% 100%, rgb(22 143 196 / 14%), transparent 45%);
 }
 
 .hero-orbit {
@@ -235,7 +213,7 @@ button:disabled {
   right: -4rem;
   width: 25rem;
   height: 25rem;
-  border: 1px solid rgb(26 33 28 / 8%);
+  border: 1px solid rgb(53 169 219 / 18%);
   border-radius: 50%;
 }
 
@@ -243,21 +221,21 @@ button:disabled {
 .hero-orbit::after {
   position: absolute;
   inset: 4rem;
-  border: 1px solid rgb(26 33 28 / 7%);
+  border: 1px solid rgb(53 169 219 / 14%);
   border-radius: 50%;
   content: "";
 }
 
 .hero-orbit::after {
   inset: 8.2rem;
-  border: 2.5rem solid rgb(215 244 66 / 42%);
+  border: 2.5rem solid rgb(22 143 196 / 15%);
 }
 
 .metric-card {
   min-width: 0;
-  border: 1px solid rgb(26 33 28 / 8%);
-  border-radius: 1.1rem;
-  background: rgb(255 255 255 / 67%);
+  border: 1px solid rgb(255 255 255 / 9%);
+  border-radius: 0.6rem;
+  background: rgb(255 255 255 / 6%);
   padding: 0.85rem;
   backdrop-filter: blur(8px);
 }
@@ -265,7 +243,7 @@ button:disabled {
 .metric-label {
   margin-top: 0.9rem;
   overflow: hidden;
-  color: #858b86;
+  color: rgb(255 255 255 / 45%);
   font-size: 0.52rem;
   font-weight: 800;
   letter-spacing: 0.11em;

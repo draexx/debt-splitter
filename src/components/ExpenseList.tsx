@@ -19,7 +19,7 @@ export function ExpenseList({
     <section className="panel overflow-hidden" aria-labelledby="expenses-title">
       <div className="flex items-center justify-between border-b border-black/8 px-5 py-5 sm:px-6">
         <div className="flex items-center gap-3">
-          <span className="icon-tile bg-[#c9c8ff]">
+          <span className="icon-tile bg-[#168fc4]">
             <ReceiptText size={18} />
           </span>
           <div>
