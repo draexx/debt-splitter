@@ -6,7 +6,7 @@ Proyecto de **The Lab — Pedro Carranza**, con el monograma oficial y un sistem
 
 ## Características
 
-- React 19, TypeScript estricto y Vite.
+- React 19.3, TypeScript estricto y Vite 8.
 - Interfaz responsive construida con Tailwind CSS y Lucide.
 - Fuentes Inter y Orbitron autoalojadas, sin llamadas a servicios tipográficos externos.
 - División equitativa con manejo correcto de centavos indivisibles.
@@ -16,7 +16,22 @@ Proyecto de **The Lab — Pedro Carranza**, con el monograma oficial y un sistem
 - Validación estructural antes de restaurar enlaces o datos locales.
 - Soporte para BOB, USD y EUR.
 
+## Stack técnico
+
+| Capa | Tecnología | Rol |
+|---|---|---|
+| Bundler | Vite 8 | Compilación y HMR de desarrollo |
+| UI | React 19.3.1 + StrictMode | Renderizado declarativo por componentes |
+| Tipado | TypeScript 7 — Strict Mode | Contratos estrictos sin `any` implícito |
+| Estilos | Tailwind CSS 4 (`@tailwindcss/vite`) | Diseño responsive utility-first |
+| Iconografía | Lucide React | Iconos consistentes y tree-shakeable |
+| Linter | Oxlint | Análisis estático de React y TypeScript |
+| Testing | Vitest 5 | Pruebas del motor de deuda y del codec URL |
+| Package manager | pnpm 9 | Dependencias reproducibles mediante lockfile |
+
 ## Desarrollo
+
+**Requisitos previos:** Node.js ≥ 22 · pnpm ≥ 9
 
 ```bash
 pnpm install
@@ -50,7 +65,7 @@ La producción actual se publica con Wrangler sobre Cloudflare Pages. Para conec
 - **Build output:** `dist`
 - **Preset:** Vite
 
-Producción: [https://debt-splitter.pages.dev](https://debt-splitter.pages.dev)
+Producción: [https://dgs.pedrocarranza.com](https://dgs.pedrocarranza.com)
 
 ### Límite gratuito de Cloudflare Pages
 
@@ -77,3 +92,11 @@ src/
 ## Privacidad
 
 No hay servidor de aplicación, cuentas ni base de datos. Los gastos permanecen en el dispositivo y solo salen de él cuando el usuario copia y comparte explícitamente una URL con estado.
+
+## Contribución
+
+Este repositorio sigue el estándar de flujo de trabajo de [pedrocarranza.com](https://pedrocarranza.com). Los pull requests deben pasar `pnpm lint && pnpm test && pnpm build` sin advertencias antes de ser considerados para revisión.
+
+---
+
+<sub>**DGS — Debt Graph Splitter** · Desarrollado por [Pedro Carranza](https://pedrocarranza.com) · Licencia MIT</sub>
