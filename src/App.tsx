@@ -335,10 +335,18 @@ function App() {
 
       <footer className="border-t border-black/8 px-4 py-6 text-xs text-[#737a74] sm:px-7">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3">
-          <p>
-            Hecho para dividir gastos, no amistades.{' '}
-            <span className="font-bold text-[#0e3146]">100% client-side.</span>
-          </p>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <p>
+              Hecho para dividir gastos, no amistades.{' '}
+              <span className="font-bold text-[#0e3146]">100% client-side.</span>
+            </p>
+            <a
+              href="https://pedrocarranza.com"
+              className="font-bold text-[#2a99c9] transition hover:text-[#e9691e]"
+            >
+              Pedro Carranza · The Lab
+            </a>
+          </div>
           <a
             href="https://github.com/draexx/debt-splitter"
             target="_blank"
