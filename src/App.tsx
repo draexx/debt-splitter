@@ -242,8 +242,8 @@ function App() {
               maxLength={60}
             />
             <p className="mt-4 max-w-xl text-sm leading-6 text-white/60 sm:text-base">
-              Registra gastos, divide por quien participó y convierte un grafo
-              de deudas complejo en los pagos más simples posibles. Sin cuentas
+              Registra gastos, divide según quién participó y convierte las
+              deudas del grupo en los pagos más simples posibles. Sin cuentas
               ni servidor.
             </p>
           </div>

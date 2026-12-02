@@ -1,6 +1,6 @@
-# DGS — Debt Graph Splitter
+# DGS — Debt Group Splitter
 
-Motor client-side para dividir gastos y simplificar deudas entre varias personas. La aplicación calcula balances exactos en centavos, reduce el grafo de pagos y mantiene el estado en el navegador sin backend.
+Motor client-side para dividir gastos y simplificar deudas dentro de un grupo. La aplicación calcula balances exactos en centavos, reduce los pagos necesarios entre participantes y mantiene el estado en el navegador sin backend.
 
 Proyecto de **The Lab — Pedro Carranza**, con el monograma oficial y un sistema visual coherente con la marca: azul técnico, acento naranja, tipografía Inter/Orbitron y lenguaje de terminal.
 
@@ -99,4 +99,4 @@ Este repositorio sigue el estándar de flujo de trabajo de [pedrocarranza.com](h
 
 ---
 
-<sub>**DGS — Debt Graph Splitter** · Desarrollado por [Pedro Carranza](https://pedrocarranza.com) · Licencia MIT</sub>
+<sub>**DGS — Debt Group Splitter** · Desarrollado por [Pedro Carranza](https://pedrocarranza.com) · Licencia MIT</sub>

@@ -40,7 +40,7 @@ export function SettlementView({
           </span>
         </div>
         <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/55">
-          El grafo se reduce al mínimo número de pagos para equilibrar el grupo.
+          Las deudas se reducen al mínimo número de pagos para equilibrar el grupo.
         </p>
       </div>
 
